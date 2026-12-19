@@ -1,19 +1,4 @@
-# Core web app runtime
-streamlit>=1.37,<2.0
-pandas>=2.2
-numpy>=1.26
-xgboost>=2.0
-requests>=2.31
-beautifulsoup4>=4.12
-lxml>=5.0
-urllib3>=2.2
-
-# Training / evaluation / data scripts
-scikit-learn>=1.4
-matplotlib>=3.8
-openpyxl>=3.1
-pdfplumber>=0.11
-pypdf>=4.0
-
-# Optional: Stage 8 PyTorch MLP (not needed to run Streamlit app)
-# torch>=2.2
+streamlit==1.68.0
+pandas>=2.2,<4
+numpy>=1.26,<3
+xgboost==3.4.1
