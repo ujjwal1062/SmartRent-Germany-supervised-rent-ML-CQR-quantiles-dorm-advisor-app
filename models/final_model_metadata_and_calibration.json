@@ -1,0 +1,113 @@
+{
+  "note": "FINAL QUANTILE MODELS (q10/q50/q90) TRAINED ON ALL 258,980 CLEANED ROWS. NO HONEST TEST SCORE. ALL REPORTED ACCURACY NUMBERS COME FROM SPLIT-TRAINED MODELS (STAGES 3-8).",
+  "model_type": "xgboost_F2a_no_text_quantiles",
+  "params": {
+    "max_depth": 10,
+    "min_child_weight": 10,
+    "learning_rate": 0.05,
+    "n_estimators": 470
+  },
+  "target_encoding_k": 10.0,
+  "n_train_rows": 258980,
+  "n_features": 280,
+  "model_files": {
+    "q10": "D:\\dont delete ujjwal\\ml_project\\models\\final_xgb_F2a_q10.json",
+    "q50": "D:\\dont delete ujjwal\\ml_project\\models\\final_xgb_F2a_q50.json",
+    "q90": "D:\\dont delete ujjwal\\ml_project\\models\\final_xgb_F2a_q90.json"
+  },
+  "calibration": {
+    "reference_and_scenarios": {
+      "snapshot_rows": [
+        {
+          "snapshot_label": "Sep18",
+          "snapshot_month": "2018-09",
+          "row_count": 46148,
+          "rent_index_value": 105.05,
+          "overall_cpi_value": 105.28
+        },
+        {
+          "snapshot_label": "May19",
+          "snapshot_month": "2019-05",
+          "row_count": 73820,
+          "rent_index_value": 106.12,
+          "overall_cpi_value": 105.67
+        },
+        {
+          "snapshot_label": "Oct19",
+          "snapshot_month": "2019-10",
+          "row_count": 64030,
+          "rent_index_value": 106.74,
+          "overall_cpi_value": 106.3
+        },
+        {
+          "snapshot_label": "Feb20",
+          "snapshot_month": "2020-02",
+          "row_count": 74982,
+          "rent_index_value": 107.28,
+          "overall_cpi_value": 105.71
+        }
+      ],
+      "total_rows": 258980,
+      "ref_rent_index": 106.41847617576647,
+      "ref_overall_cpi_index": 105.7678471696656,
+      "latest_rent_month": "2026-10",
+      "latest_rent_index": 121.37,
+      "latest_cpi_month": "2026-10",
+      "latest_cpi_index": 136.98,
+      "scenario_low": 1.1404974433155648,
+      "scenario_high": 1.2951005779692761,
+      "scenario_midpoint": 1.2177990106424206
+    },
+    "warm_rent": {
+      "national_all_median": 1.311764705882353,
+      "national_studio_median": 1.3164556962025316,
+      "fallback_counts": {
+        "studio_city": 412,
+        "all_city": 7
+      }
+    },
+    "conformal_postcode": {
+      "delta_lo_eur": 3.050486755371167,
+      "delta_hi_eur": 28.761685180664067
+    },
+    "conformal_time_forward": {
+      "delta_lo_eur": 5.125298889160166,
+      "delta_hi_eur": 14.324792480468787
+    },
+    "conformal_default_used_by_app": "postcode",
+    "city_to_regio2": {
+      "Saarbr\u00fccken": "Stadtverband_Saarbr\u00fccken_Kreis",
+      "Kaiserslautern": "Kaiserslautern",
+      "Darmstadt": "Darmstadt",
+      "Aachen": "Aachen",
+      "Berlin": "Berlin",
+      "Bremen": "Bremen",
+      "Hamburg": "Hamburg",
+      "Ulm": "Ulm",
+      "Landau": "Landau_in_der_Pfalz"
+    },
+    "target_cities": [
+      "Saarbr\u00fccken",
+      "Kaiserslautern",
+      "Darmstadt",
+      "Aachen",
+      "Berlin",
+      "Bremen",
+      "Hamburg",
+      "Ulm"
+    ],
+    "priority_cities_for_manual_entry": [
+      "Saarbr\u00fccken",
+      "Kaiserslautern",
+      "Darmstadt"
+    ],
+    "city_size_rules": {
+      "insufficient_below": 100,
+      "low_confidence_below": 300
+    },
+    "market_anchor": {
+      "shrink_m": 3.0,
+      "prior_midpoint": 1.2177990106424206
+    }
+  }
+}

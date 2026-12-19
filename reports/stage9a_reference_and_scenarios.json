@@ -1,0 +1,42 @@
+{
+  "snapshot_rows": [
+    {
+      "snapshot_label": "Sep18",
+      "snapshot_month": "2018-09",
+      "row_count": 46148,
+      "rent_index_value": 105.05,
+      "overall_cpi_value": 105.28
+    },
+    {
+      "snapshot_label": "May19",
+      "snapshot_month": "2019-05",
+      "row_count": 73820,
+      "rent_index_value": 106.12,
+      "overall_cpi_value": 105.67
+    },
+    {
+      "snapshot_label": "Oct19",
+      "snapshot_month": "2019-10",
+      "row_count": 64030,
+      "rent_index_value": 106.74,
+      "overall_cpi_value": 106.3
+    },
+    {
+      "snapshot_label": "Feb20",
+      "snapshot_month": "2020-02",
+      "row_count": 74982,
+      "rent_index_value": 107.28,
+      "overall_cpi_value": 105.71
+    }
+  ],
+  "total_rows": 258980,
+  "ref_rent_index": 106.41847617576647,
+  "ref_overall_cpi_index": 105.7678471696656,
+  "latest_rent_month": "2026-10",
+  "latest_rent_index": 121.37,
+  "latest_cpi_month": "2026-10",
+  "latest_cpi_index": 136.98,
+  "scenario_low": 1.1404974433155648,
+  "scenario_high": 1.2951005779692761,
+  "scenario_midpoint": 1.2177990106424206
+}

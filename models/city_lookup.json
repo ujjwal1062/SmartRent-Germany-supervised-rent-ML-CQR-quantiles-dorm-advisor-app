@@ -1,0 +1,3354 @@
+{
+  "Leipzig": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 12582,
+    "studio_rows": 1156,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3075728619206881,
+    "warm_fallback_level": "studio_city"
+  },
+  "Chemnitz": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 11158,
+    "studio_rows": 1070,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.426783625730994,
+    "warm_fallback_level": "studio_city"
+  },
+  "Berlin": {
+    "regio1": "Berlin",
+    "cleaned_rows": 10019,
+    "studio_rows": 1220,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2026329795499895,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dresden": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 7213,
+    "studio_rows": 990,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3,
+    "warm_fallback_level": "studio_city"
+  },
+  "Magdeburg": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 4559,
+    "studio_rows": 387,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.380952380952381,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00fcnchen": {
+    "regio1": "Bayern",
+    "cleaned_rows": 4295,
+    "studio_rows": 702,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1307112485504445,
+    "warm_fallback_level": "studio_city"
+  },
+  "Essen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 4243,
+    "studio_rows": 269,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Frankfurt_am_Main": {
+    "regio1": "Hessen",
+    "cleaned_rows": 4140,
+    "studio_rows": 645,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1666666666666667,
+    "warm_fallback_level": "studio_city"
+  },
+  "Halle_Saale": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 4135,
+    "studio_rows": 466,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3461538461538463,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hamburg": {
+    "regio1": "Hamburg",
+    "cleaned_rows": 3703,
+    "studio_rows": 293,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2291666666666667,
+    "warm_fallback_level": "studio_city"
+  },
+  "D\u00fcsseldorf": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 3623,
+    "studio_rows": 346,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2289599702003793,
+    "warm_fallback_level": "studio_city"
+  },
+  "Duisburg": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 3361,
+    "studio_rows": 144,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4285714285714286,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dortmund": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 3068,
+    "studio_rows": 214,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.323708403470154,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mittelsachsen_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 2997,
+    "studio_rows": 365,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.411764705882353,
+    "warm_fallback_level": "studio_city"
+  },
+  "Gelsenkirchen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 2804,
+    "studio_rows": 89,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Recklinghausen_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 2659,
+    "studio_rows": 83,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.411723163841808,
+    "warm_fallback_level": "studio_city"
+  },
+  "K\u00f6ln": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 2652,
+    "studio_rows": 481,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2018504371445546,
+    "warm_fallback_level": "studio_city"
+  },
+  "Zwickau": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 2417,
+    "studio_rows": 257,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wuppertal": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 2312,
+    "studio_rows": 268,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3934837092731829,
+    "warm_fallback_level": "studio_city"
+  },
+  "Zwickau_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 2247,
+    "studio_rows": 224,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4666666666666666,
+    "warm_fallback_level": "studio_city"
+  },
+  "Leipzig_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 2115,
+    "studio_rows": 190,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3902439024390243,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mei\u00dfen_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 2107,
+    "studio_rows": 197,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.385290148448043,
+    "warm_fallback_level": "studio_city"
+  },
+  "S\u00e4chsische_Schweiz_Osterzgebirge_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 2024,
+    "studio_rows": 225,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4267857142857143,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bochum": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1967,
+    "studio_rows": 110,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4090909090909092,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bremen": {
+    "regio1": "Bremen",
+    "cleaned_rows": 1927,
+    "studio_rows": 132,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3255813953488371,
+    "warm_fallback_level": "studio_city"
+  },
+  "Gera": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 1857,
+    "studio_rows": 283,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4134801591765862,
+    "warm_fallback_level": "studio_city"
+  },
+  "Aachen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1850,
+    "studio_rows": 307,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2972972972972974,
+    "warm_fallback_level": "studio_city"
+  },
+  "Plauen": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 1813,
+    "studio_rows": 195,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4324324324324325,
+    "warm_fallback_level": "studio_city"
+  },
+  "Erzgebirgskreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 1804,
+    "studio_rows": 132,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4285714285714286,
+    "warm_fallback_level": "studio_city"
+  },
+  "N\u00fcrnberg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 1770,
+    "studio_rows": 296,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.171875,
+    "warm_fallback_level": "studio_city"
+  },
+  "Stuttgart": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 1761,
+    "studio_rows": 270,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.11864406779661,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hannover": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 1698,
+    "studio_rows": 150,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2615831842576029,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wiesbaden": {
+    "regio1": "Hessen",
+    "cleaned_rows": 1676,
+    "studio_rows": 123,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2380952380952381,
+    "warm_fallback_level": "studio_city"
+  },
+  "Saalekreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 1514,
+    "studio_rows": 125,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4511306532663317,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bautzen_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 1483,
+    "studio_rows": 161,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4186046511627908,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mettmann_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1471,
+    "studio_rows": 100,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.294871794871795,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00e4rkischer_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1460,
+    "studio_rows": 62,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.373704221232899,
+    "warm_fallback_level": "studio_city"
+  },
+  "Burgenlandkreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 1410,
+    "studio_rows": 90,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4545454545454546,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hagen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1382,
+    "studio_rows": 59,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4103535353535355,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ennepe_Ruhr_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1370,
+    "studio_rows": 66,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4070246937294757,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mannheim": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 1363,
+    "studio_rows": 196,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2413793103448276,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00f6nchengladbach": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1346,
+    "studio_rows": 109,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.418010752688172,
+    "warm_fallback_level": "studio_city"
+  },
+  "Krefeld": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1325,
+    "studio_rows": 120,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3654916512059367,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bonn": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1311,
+    "studio_rows": 185,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2544201378483668,
+    "warm_fallback_level": "studio_city"
+  },
+  "Harz_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 1235,
+    "studio_rows": 85,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4023473070048227,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rhein_Sieg_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1169,
+    "studio_rows": 66,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3044117647058824,
+    "warm_fallback_level": "studio_city"
+  },
+  "Erfurt": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 1163,
+    "studio_rows": 160,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neuss_Rhein_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1154,
+    "studio_rows": 72,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dessau_Ro\u00dflau": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 1145,
+    "studio_rows": 138,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3695652173913044,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wesel_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1142,
+    "studio_rows": 31,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3596819846819845,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hannover_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 1131,
+    "studio_rows": 50,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3316509512824508,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rhein_Erft_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1122,
+    "studio_rows": 78,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3412462908011868,
+    "warm_fallback_level": "studio_city"
+  },
+  "Herne": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1097,
+    "studio_rows": 44,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3934961764050784,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bielefeld": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1079,
+    "studio_rows": 99,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3212530712530712,
+    "warm_fallback_level": "studio_city"
+  },
+  "Nordsachsen_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 1073,
+    "studio_rows": 93,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3863636363636365,
+    "warm_fallback_level": "studio_city"
+  },
+  "Unna_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 1044,
+    "studio_rows": 26,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.434782608695652,
+    "warm_fallback_level": "studio_city"
+  },
+  "Offenbach_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 1026,
+    "studio_rows": 75,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2784810126582278,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00f6rlitz_Kreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 956,
+    "studio_rows": 81,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4615384615384615,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bremerhaven": {
+    "regio1": "Bremen",
+    "cleaned_rows": 949,
+    "studio_rows": 64,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.5,
+    "warm_fallback_level": "studio_city"
+  },
+  "Aachen_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 929,
+    "studio_rows": 37,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4104895104895103,
+    "warm_fallback_level": "studio_city"
+  },
+  "Main_Kinzig_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 927,
+    "studio_rows": 80,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rhein_Neckar_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 922,
+    "studio_rows": 71,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.267511177347243,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00f6rlitz": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 917,
+    "studio_rows": 84,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4190856317663008,
+    "warm_fallback_level": "studio_city"
+  },
+  "Vogtlandkreis": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 890,
+    "studio_rows": 75,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.432125307125307,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00fclheim_an_der_Ruhr": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 876,
+    "studio_rows": 55,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3783783783783783,
+    "warm_fallback_level": "studio_city"
+  },
+  "Braunschweig": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 874,
+    "studio_rows": 69,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.32777115613826,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kiel": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 870,
+    "studio_rows": 89,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3162842267704338,
+    "warm_fallback_level": "studio_city"
+  },
+  "Cottbus": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 865,
+    "studio_rows": 73,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.483271375464684,
+    "warm_fallback_level": "studio_city"
+  },
+  "Pinneberg_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 861,
+    "studio_rows": 54,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3285714285714285,
+    "warm_fallback_level": "studio_city"
+  },
+  "Augsburg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 844,
+    "studio_rows": 147,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2335928809788654,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kassel": {
+    "regio1": "Hessen",
+    "cleaned_rows": 839,
+    "studio_rows": 82,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3660879296891042,
+    "warm_fallback_level": "studio_city"
+  },
+  "Anhalt_Bitterfeld_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 826,
+    "studio_rows": 89,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4444444444444444,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mainz": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 819,
+    "studio_rows": 164,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2135258358662613,
+    "warm_fallback_level": "studio_city"
+  },
+  "Main_Taunus_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 813,
+    "studio_rows": 54,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.237391646966115,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hochtaunuskreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 812,
+    "studio_rows": 33,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.235042735042735,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rheinisch_Bergischer_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 792,
+    "studio_rows": 31,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3266666666666667,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schwerin": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 788,
+    "studio_rows": 75,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4130434782608696,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rostock": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 778,
+    "studio_rows": 76,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3846153846153846,
+    "warm_fallback_level": "studio_city"
+  },
+  "L\u00f6rrach_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 775,
+    "studio_rows": 88,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Minden_L\u00fcbbecke_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 774,
+    "studio_rows": 38,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2612355212355213,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oberhausen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 746,
+    "studio_rows": 36,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3888888888888888,
+    "warm_fallback_level": "studio_city"
+  },
+  "Goslar_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 746,
+    "studio_rows": 92,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4831649831649831,
+    "warm_fallback_level": "studio_city"
+  },
+  "Viersen_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 742,
+    "studio_rows": 42,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3477011494252873,
+    "warm_fallback_level": "studio_city"
+  },
+  "Esslingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 729,
+    "studio_rows": 100,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1523947750362844,
+    "warm_fallback_level": "studio_city"
+  },
+  "Stadtverband_Saarbr\u00fccken_Kreis": {
+    "regio1": "Saarland",
+    "cleaned_rows": 719,
+    "studio_rows": 99,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neubrandenburg": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 717,
+    "studio_rows": 91,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.510099979596001,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wetteraukreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 709,
+    "studio_rows": 56,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2576036866359446,
+    "warm_fallback_level": "studio_city"
+  },
+  "Gie\u00dfen_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 709,
+    "studio_rows": 165,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3239615554573576,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00f6ttingen_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 693,
+    "studio_rows": 156,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3210916442048517,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rheingau_Taunus_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 664,
+    "studio_rows": 65,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2533333333333334,
+    "warm_fallback_level": "studio_city"
+  },
+  "B\u00f6rde_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 649,
+    "studio_rows": 63,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4013422818791947,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kleve_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 645,
+    "studio_rows": 20,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2571428571428571,
+    "warm_fallback_level": "studio_city"
+  },
+  "Solingen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 645,
+    "studio_rows": 38,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3799665910989143,
+    "warm_fallback_level": "studio_city"
+  },
+  "Segeberg_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 642,
+    "studio_rows": 37,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2598733795598434,
+    "warm_fallback_level": "studio_city"
+  },
+  "Salzlandkreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 636,
+    "studio_rows": 48,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4677552518117603,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mansfeld_S\u00fcdharz_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 635,
+    "studio_rows": 31,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4034132171387075,
+    "warm_fallback_level": "studio_city"
+  },
+  "Remscheid": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 632,
+    "studio_rows": 34,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4595744680851064,
+    "warm_fallback_level": "studio_city"
+  },
+  "Lippe_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 631,
+    "studio_rows": 32,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3266666666666667,
+    "warm_fallback_level": "studio_city"
+  },
+  "Stendal_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 623,
+    "studio_rows": 60,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3964285714285714,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00fcnchen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 622,
+    "studio_rows": 71,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1538461538461537,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hildesheim_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 617,
+    "studio_rows": 49,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Gro\u00df_Gerau_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 616,
+    "studio_rows": 90,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2666666666666666,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ludwigsburg_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 610,
+    "studio_rows": 42,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1754385964912282,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oldenburg_Oldenburg": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 596,
+    "studio_rows": 58,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Paderborn_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 596,
+    "studio_rows": 63,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2448979591836735,
+    "warm_fallback_level": "studio_city"
+  },
+  "B\u00f6blingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 595,
+    "studio_rows": 66,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1923076923076923,
+    "warm_fallback_level": "studio_city"
+  },
+  "Siegen_Wittgenstein_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 593,
+    "studio_rows": 54,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3425019060465662,
+    "warm_fallback_level": "studio_city"
+  },
+  "Trier": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 585,
+    "studio_rows": 136,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2408205404434867,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ingolstadt": {
+    "regio1": "Bayern",
+    "cleaned_rows": 576,
+    "studio_rows": 79,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.25,
+    "warm_fallback_level": "studio_city"
+  },
+  "Flensburg": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 575,
+    "studio_rows": 31,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kaiserslautern": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 573,
+    "studio_rows": 226,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3487179487179488,
+    "warm_fallback_level": "studio_city"
+  },
+  "Altenburger_Land_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 568,
+    "studio_rows": 39,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4547619047619047,
+    "warm_fallback_level": "studio_city"
+  },
+  "Offenbach_am_Main": {
+    "regio1": "Hessen",
+    "cleaned_rows": 567,
+    "studio_rows": 48,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2727272727272727,
+    "warm_fallback_level": "studio_city"
+  },
+  "Uckermark_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 552,
+    "studio_rows": 62,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4499799919967988,
+    "warm_fallback_level": "studio_city"
+  },
+  "Marburg_Biedenkopf_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 540,
+    "studio_rows": 139,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.290909090909091,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00fcnster": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 539,
+    "studio_rows": 77,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2473867595818815,
+    "warm_fallback_level": "studio_city"
+  },
+  "Celle_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 536,
+    "studio_rows": 46,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3810498883097542,
+    "warm_fallback_level": "studio_city"
+  },
+  "Heinsberg_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 534,
+    "studio_rows": 9,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3478260869565217,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oberbergischer_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 532,
+    "studio_rows": 26,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4019230769230768,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wilhelmshaven": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 529,
+    "studio_rows": 31,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.451505016722408,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wittenberg_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 529,
+    "studio_rows": 45,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4755952380952382,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00fctersloh_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 527,
+    "studio_rows": 15,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2972972972972974,
+    "warm_fallback_level": "studio_city"
+  },
+  "Greiz_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 526,
+    "studio_rows": 42,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4210774855285875,
+    "warm_fallback_level": "studio_city"
+  },
+  "D\u00fcren_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 523,
+    "studio_rows": 28,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3083333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Regensburg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 517,
+    "studio_rows": 89,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2448979591836735,
+    "warm_fallback_level": "studio_city"
+  },
+  "Heidelberg": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 517,
+    "studio_rows": 83,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2314071696094169,
+    "warm_fallback_level": "studio_city"
+  },
+  "Karlsruhe_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 511,
+    "studio_rows": 33,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2635294117647058,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mainz_Bingen_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 511,
+    "studio_rows": 39,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2761785458635853,
+    "warm_fallback_level": "studio_city"
+  },
+  "Heilbronn_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 510,
+    "studio_rows": 34,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1777777777777778,
+    "warm_fallback_level": "studio_city"
+  },
+  "Koblenz": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 499,
+    "studio_rows": 61,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2222222222222223,
+    "warm_fallback_level": "studio_city"
+  },
+  "Brandenburg_an_der_Havel": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 495,
+    "studio_rows": 102,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3619010638297873,
+    "warm_fallback_level": "studio_city"
+  },
+  "Salzgitter": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 493,
+    "studio_rows": 25,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4499667553191489,
+    "warm_fallback_level": "studio_city"
+  },
+  "Barnim_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 492,
+    "studio_rows": 38,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Borken_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 490,
+    "studio_rows": 6,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.329761904761905,
+    "warm_fallback_level": "studio_city"
+  },
+  "Darmstadt_Dieburg_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 487,
+    "studio_rows": 35,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2523458445040214,
+    "warm_fallback_level": "studio_city"
+  },
+  "Soest_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 484,
+    "studio_rows": 24,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Potsdam": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 477,
+    "studio_rows": 53,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.280373831775701,
+    "warm_fallback_level": "studio_city"
+  },
+  "Gotha_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 474,
+    "studio_rows": 33,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3821659215101838,
+    "warm_fallback_level": "studio_city"
+  },
+  "Darmstadt": {
+    "regio1": "Hessen",
+    "cleaned_rows": 474,
+    "studio_rows": 59,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.219401429989265,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bergstra\u00dfe_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 465,
+    "studio_rows": 22,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3125,
+    "warm_fallback_level": "studio_city"
+  },
+  "Harburg_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 464,
+    "studio_rows": 11,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2666666666666666,
+    "warm_fallback_level": "studio_city"
+  },
+  "Karlsruhe": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 463,
+    "studio_rows": 86,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.217218137254902,
+    "warm_fallback_level": "studio_city"
+  },
+  "Osnabr\u00fcck": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 455,
+    "studio_rows": 48,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3025423728813559,
+    "warm_fallback_level": "studio_city"
+  },
+  "Stormarn_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 446,
+    "studio_rows": 35,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.243279569892473,
+    "warm_fallback_level": "studio_city"
+  },
+  "Herzogtum_Lauenburg_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 445,
+    "studio_rows": 17,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.297178130511464,
+    "warm_fallback_level": "studio_city"
+  },
+  "Unstrut_Hainich_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 445,
+    "studio_rows": 36,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Westerwaldkreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 436,
+    "studio_rows": 22,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3571428571428572,
+    "warm_fallback_level": "studio_city"
+  },
+  "L\u00fcneburg_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 436,
+    "studio_rows": 34,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2779181500493664,
+    "warm_fallback_level": "studio_city"
+  },
+  "Eisenach": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 433,
+    "studio_rows": 37,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4019834710743801,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rendsburg_Eckernf\u00f6rde_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 424,
+    "studio_rows": 33,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.406060606060606,
+    "warm_fallback_level": "studio_city"
+  },
+  "Stade_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 423,
+    "studio_rows": 12,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2422494592645998,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bad_Kreuznach_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 419,
+    "studio_rows": 18,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schleswig_Flensburg_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 409,
+    "studio_rows": 16,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3662437948152233,
+    "warm_fallback_level": "studio_city"
+  },
+  "Altmarkkreis_Salzwedel": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 407,
+    "studio_rows": 31,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4782608695652173,
+    "warm_fallback_level": "studio_city"
+  },
+  "Steinfurt_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 405,
+    "studio_rows": 13,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.343793103448276,
+    "warm_fallback_level": "studio_city"
+  },
+  "Northeim_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 400,
+    "studio_rows": 25,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3752610814574147,
+    "warm_fallback_level": "studio_city"
+  },
+  "Nordvorpommern_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 397,
+    "studio_rows": 39,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mecklenburg_Strelitz_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 393,
+    "studio_rows": 45,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4547480149084429,
+    "warm_fallback_level": "studio_city"
+  },
+  "Passau": {
+    "regio1": "Bayern",
+    "cleaned_rows": 386,
+    "studio_rows": 96,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2658227848101267,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ludwigslust_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 383,
+    "studio_rows": 24,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3671523982999392,
+    "warm_fallback_level": "studio_city"
+  },
+  "F\u00fcrth": {
+    "regio1": "Bayern",
+    "cleaned_rows": 383,
+    "studio_rows": 66,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Mayen_Koblenz_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 376,
+    "studio_rows": 28,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.28,
+    "warm_fallback_level": "studio_city"
+  },
+  "Nordwestmecklenburg_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 374,
+    "studio_rows": 37,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.5220689655172412,
+    "warm_fallback_level": "studio_city"
+  },
+  "Heilbronn": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 374,
+    "studio_rows": 65,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2198611111111113,
+    "warm_fallback_level": "studio_city"
+  },
+  "W\u00fcrzburg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 373,
+    "studio_rows": 70,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2,
+    "warm_fallback_level": "studio_city"
+  },
+  "Limburg_Weilburg_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 371,
+    "studio_rows": 22,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "L\u00fcbeck": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 364,
+    "studio_rows": 33,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3084166666666666,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rosenheim_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 364,
+    "studio_rows": 14,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.23614663256607,
+    "warm_fallback_level": "studio_city"
+  },
+  "Helmstedt_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 362,
+    "studio_rows": 12,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Nordhausen_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 359,
+    "studio_rows": 44,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4907407407407407,
+    "warm_fallback_level": "studio_city"
+  },
+  "Jerichower_Land_Kreis": {
+    "regio1": "Sachsen_Anhalt",
+    "cleaned_rows": 359,
+    "studio_rows": 32,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4090608465608465,
+    "warm_fallback_level": "studio_city"
+  },
+  "Fulda_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 359,
+    "studio_rows": 51,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2564102564102564,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ortenaukreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 359,
+    "studio_rows": 16,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.25,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rems_Murr_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 354,
+    "studio_rows": 21,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2040816326530612,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dahme_Spreewald_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 352,
+    "studio_rows": 34,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3196480938416422,
+    "warm_fallback_level": "studio_city"
+  },
+  "Erlangen": {
+    "regio1": "Bayern",
+    "cleaned_rows": 351,
+    "studio_rows": 95,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2255766621438262,
+    "warm_fallback_level": "studio_city"
+  },
+  "Aschaffenburg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 350,
+    "studio_rows": 34,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.272,
+    "warm_fallback_level": "studio_city"
+  },
+  "Herford_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 349,
+    "studio_rows": 13,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.25,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ludwigshafen_am_Rhein": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 346,
+    "studio_rows": 32,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3157894736842106,
+    "warm_fallback_level": "studio_city"
+  },
+  "Potsdam_Mittelmark_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 344,
+    "studio_rows": 33,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3337789661319073,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hochsauerlandkreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 344,
+    "studio_rows": 11,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4285714285714286,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oberspreewald_Lausitz_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 343,
+    "studio_rows": 24,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4864864864864864,
+    "warm_fallback_level": "studio_city"
+  },
+  "Leverkusen": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 337,
+    "studio_rows": 28,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3238095238095238,
+    "warm_fallback_level": "studio_city"
+  },
+  "Freising_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 336,
+    "studio_rows": 37,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.1935483870967742,
+    "warm_fallback_level": "studio_city"
+  },
+  "Teltow_Fl\u00e4ming_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 332,
+    "studio_rows": 21,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3741638795986622,
+    "warm_fallback_level": "studio_city"
+  },
+  "Reutlingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 327,
+    "studio_rows": 29,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3235294117647058,
+    "warm_fallback_level": "studio_city"
+  },
+  "Greifswald": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 327,
+    "studio_rows": 47,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2969735158670141,
+    "warm_fallback_level": "studio_city"
+  },
+  "Augsburg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 325,
+    "studio_rows": 17,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ostholstein_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 324,
+    "studio_rows": 26,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3245614035087718,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oberhavel_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 322,
+    "studio_rows": 24,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.197623828647925,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neum\u00fcnster": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 319,
+    "studio_rows": 14,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3818181818181818,
+    "warm_fallback_level": "studio_city"
+  },
+  "T\u00fcbingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 319,
+    "studio_rows": 29,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.230233918128655,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bottrop": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 317,
+    "studio_rows": 10,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3859649122807018,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ahrweiler_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 315,
+    "studio_rows": 23,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3375527426160336,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00e4rkisch_Oderland_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 314,
+    "studio_rows": 25,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3110589591567852,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hameln_Pyrmont_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 309,
+    "studio_rows": 19,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.4273504273504274,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bodenseekreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 308,
+    "studio_rows": 23,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.203448275862069,
+    "warm_fallback_level": "studio_city"
+  },
+  "Waldshut_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 305,
+    "studio_rows": 14,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3392857142857142,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oder_Spree_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 305,
+    "studio_rows": 21,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3103448275862069,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wolfsburg": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 304,
+    "studio_rows": 46,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.207142857142857,
+    "warm_fallback_level": "studio_city"
+  },
+  "Stralsund": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 304,
+    "studio_rows": 48,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.3888888888888888,
+    "warm_fallback_level": "studio_city"
+  },
+  "Pforzheim": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 302,
+    "studio_rows": 52,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.188470066518847,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ammerland_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 302,
+    "studio_rows": 11,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2797619047619047,
+    "warm_fallback_level": "studio_city"
+  },
+  "Havelland_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 301,
+    "studio_rows": 18,
+    "city_size_flag": "normal",
+    "warm_ratio_used": 1.2998133866105253,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schaumburg_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 298,
+    "studio_rows": 14,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.465686274509804,
+    "warm_fallback_level": "studio_city"
+  },
+  "Steinburg_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 296,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3459119496855345,
+    "warm_fallback_level": "studio_city"
+  },
+  "Spree_Nei\u00dfe_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 294,
+    "studio_rows": 28,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.487801428470405,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00fcstrow_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 292,
+    "studio_rows": 31,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Frankfurt_Oder": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 291,
+    "studio_rows": 19,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.451505016722408,
+    "warm_fallback_level": "studio_city"
+  },
+  "Euskirchen_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 289,
+    "studio_rows": 6,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2706552706552707,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rhein_Lahn_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 286,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3350643955130868,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hoyerswerda": {
+    "regio1": "Sachsen",
+    "cleaned_rows": 282,
+    "studio_rows": 44,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.5594405594405594,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schmalkalden_Meiningen_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 278,
+    "studio_rows": 28,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4320507572656571,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ostvorpommern_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 277,
+    "studio_rows": 25,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4150943396226414,
+    "warm_fallback_level": "studio_city"
+  },
+  "Lahn_Dill_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 277,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3555555555555556,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00f6ppingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 276,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3095238095238095,
+    "warm_fallback_level": "studio_city"
+  },
+  "Warendorf_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 273,
+    "studio_rows": 10,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3562378167641325,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ilm_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 271,
+    "studio_rows": 41,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3773584905660377,
+    "warm_fallback_level": "studio_city"
+  },
+  "Breisgau_Hochschwarzwald_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 270,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2702702702702702,
+    "warm_fallback_level": "studio_city"
+  },
+  "Landshut": {
+    "regio1": "Bayern",
+    "cleaned_rows": 266,
+    "studio_rows": 21,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.203448275862069,
+    "warm_fallback_level": "studio_city"
+  },
+  "Baden_Baden": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 266,
+    "studio_rows": 15,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2313397129186603,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neuwied_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 265,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3225806451612903,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wismar": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 259,
+    "studio_rows": 22,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4342857142857142,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00fchldorf_am_Inn_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 259,
+    "studio_rows": 6,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.175,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ulm": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 257,
+    "studio_rows": 12,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2281021897810218,
+    "warm_fallback_level": "studio_city"
+  },
+  "Holzminden_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 252,
+    "studio_rows": 35,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4028026237328564,
+    "warm_fallback_level": "studio_city"
+  },
+  "Calw_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 249,
+    "studio_rows": 40,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.303030303030303,
+    "warm_fallback_level": "studio_city"
+  },
+  "Cuxhaven_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 248,
+    "studio_rows": 10,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4330870279146142,
+    "warm_fallback_level": "studio_city"
+  },
+  "Aurich_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 246,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1642509545556636,
+    "warm_fallback_level": "studio_city"
+  },
+  "Aschaffenburg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 245,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1758280479210712,
+    "warm_fallback_level": "studio_city"
+  },
+  "Starnberg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 244,
+    "studio_rows": 17,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1872444011684518,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wesermarsch_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 241,
+    "studio_rows": 24,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4642857142857142,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bayreuth": {
+    "regio1": "Bayern",
+    "cleaned_rows": 241,
+    "studio_rows": 88,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.330878575819586,
+    "warm_fallback_level": "studio_city"
+  },
+  "F\u00fcrstenfeldbruck_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 240,
+    "studio_rows": 21,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1884057971014492,
+    "warm_fallback_level": "studio_city"
+  },
+  "Osterode_am_Harz_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 239,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.5147058823529411,
+    "warm_fallback_level": "studio_city"
+  },
+  "Pfaffenhofen_an_der_Ilm_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 237,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.243331164606376,
+    "warm_fallback_level": "studio_city"
+  },
+  "Erding_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 236,
+    "studio_rows": 23,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.198744769874477,
+    "warm_fallback_level": "studio_city"
+  },
+  "Coesfeld_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 234,
+    "studio_rows": 6,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3083242059145674,
+    "warm_fallback_level": "studio_city"
+  },
+  "Elbe_Elster_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 232,
+    "studio_rows": 24,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.5070397315751003,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rastatt_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 232,
+    "studio_rows": 5,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3142857142857143,
+    "warm_fallback_level": "studio_city"
+  },
+  "Freiburg_im_Breisgau": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 231,
+    "studio_rows": 32,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2067567567567568,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bad_Doberan_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 230,
+    "studio_rows": 20,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.25,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kassel_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 230,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3076923076923077,
+    "warm_fallback_level": "studio_city"
+  },
+  "Diepholz_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 229,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3666666666666667,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hamm": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 228,
+    "studio_rows": 12,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.345945945945946,
+    "warm_fallback_level": "studio_city"
+  },
+  "Nordfriesland_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 228,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.0558823529411765,
+    "warm_fallback_level": "studio_city"
+  },
+  "Landshut_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 228,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2289115646258504,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dachau_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 227,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1481481481481481,
+    "warm_fallback_level": "studio_city"
+  },
+  "Osnabr\u00fcck_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 227,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.294684129429892,
+    "warm_fallback_level": "studio_city"
+  },
+  "Saarlouis_Kreis": {
+    "regio1": "Saarland",
+    "cleaned_rows": 222,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.34375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ebersberg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 220,
+    "studio_rows": 11,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.192436974789916,
+    "warm_fallback_level": "studio_city"
+  },
+  "Konstanz_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 218,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1992630385487528,
+    "warm_fallback_level": "studio_city"
+  },
+  "Deggendorf_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 217,
+    "studio_rows": 23,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2771715408118727,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ostprignitz_Ruppin_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 216,
+    "studio_rows": 27,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3846153846153846,
+    "warm_fallback_level": "studio_city"
+  },
+  "Gifhorn_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 216,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.242759546887773,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wolfenb\u00fcttel_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 215,
+    "studio_rows": 17,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3460740740740742,
+    "warm_fallback_level": "studio_city"
+  },
+  "Saarpfalz_Kreis": {
+    "regio1": "Saarland",
+    "cleaned_rows": 215,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4210289710289712,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ostalbkreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 212,
+    "studio_rows": 22,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2638888888888888,
+    "warm_fallback_level": "studio_city"
+  },
+  "Erlangen_H\u00f6chstadt_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 212,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1842105263157894,
+    "warm_fallback_level": "studio_city"
+  },
+  "R\u00fcgen_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 211,
+    "studio_rows": 23,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4367031896761626,
+    "warm_fallback_level": "studio_city"
+  },
+  "Suhl": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 210,
+    "studio_rows": 23,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.452160712812474,
+    "warm_fallback_level": "studio_city"
+  },
+  "Regensburg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 205,
+    "studio_rows": 24,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Worms": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 203,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.303030303030303,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schwarzwald_Baar_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 199,
+    "studio_rows": 31,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2655172413793103,
+    "warm_fallback_level": "studio_city"
+  },
+  "Uecker_Randow_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 199,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.5,
+    "warm_fallback_level": "studio_city"
+  },
+  "Emsland_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 199,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3088235294117647,
+    "warm_fallback_level": "studio_city"
+  },
+  "Heidekreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 199,
+    "studio_rows": 11,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4134615384615383,
+    "warm_fallback_level": "studio_city"
+  },
+  "Unterallg\u00e4u_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 197,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2985257985257985,
+    "warm_fallback_level": "studio_city"
+  },
+  "Saale_Holzland_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 194,
+    "studio_rows": 19,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.452,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schw\u00e4bisch_Hall_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 194,
+    "studio_rows": 11,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.292857142857143,
+    "warm_fallback_level": "studio_city"
+  },
+  "Alb_Donau_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 193,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3568269762299614,
+    "warm_fallback_level": "studio_city"
+  },
+  "Traunstein_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 192,
+    "studio_rows": 11,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2396825396825397,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ravensburg_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 191,
+    "studio_rows": 12,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.25,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hersfeld_Rotenburg_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 190,
+    "studio_rows": 4,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.6409168081494059,
+    "warm_fallback_level": "studio_city"
+  },
+  "Eichst\u00e4tt_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 189,
+    "studio_rows": 14,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2040816326530612,
+    "warm_fallback_level": "studio_city"
+  },
+  "Alzey_Worms_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 189,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3607810192273817,
+    "warm_fallback_level": "studio_city"
+  },
+  "Emden": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 188,
+    "studio_rows": 11,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.38,
+    "warm_fallback_level": "studio_city"
+  },
+  "Biberach_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 188,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.231578947368421,
+    "warm_fallback_level": "studio_city"
+  },
+  "Passau_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 186,
+    "studio_rows": 32,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Verden_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 184,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.422222222222222,
+    "warm_fallback_level": "studio_city"
+  },
+  "Berchtesgadener_Land_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 183,
+    "studio_rows": 15,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2941176470588236,
+    "warm_fallback_level": "studio_city"
+  },
+  "Germersheim_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 183,
+    "studio_rows": 21,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3108359133126934,
+    "warm_fallback_level": "studio_city"
+  },
+  "Werra_Mei\u00dfner_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 182,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4352941176470588,
+    "warm_fallback_level": "studio_city"
+  },
+  "Freudenstadt_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 182,
+    "studio_rows": 21,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wartburgkreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 181,
+    "studio_rows": 21,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4081632653061225,
+    "warm_fallback_level": "studio_city"
+  },
+  "Delmenhorst": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 179,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4503280613053313,
+    "warm_fallback_level": "studio_city"
+  },
+  "W\u00fcrzburg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 179,
+    "studio_rows": 14,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2826086956521738,
+    "warm_fallback_level": "studio_city"
+  },
+  "Weimar": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 177,
+    "studio_rows": 21,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Pirmasens": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 177,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3833333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bad_T\u00f6lz_Wolfratshausen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 175,
+    "studio_rows": 15,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2054794520547945,
+    "warm_fallback_level": "studio_city"
+  },
+  "Peine_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 173,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3783783783783783,
+    "warm_fallback_level": "studio_city"
+  },
+  "H\u00f6xter_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 173,
+    "studio_rows": 3,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3676923076923078,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dithmarschen_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 172,
+    "studio_rows": 10,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.6027566810358156,
+    "warm_fallback_level": "studio_city"
+  },
+  "Enzkreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 171,
+    "studio_rows": 15,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3255813953488371,
+    "warm_fallback_level": "studio_city"
+  },
+  "Vechta_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 170,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2626472626472627,
+    "warm_fallback_level": "studio_city"
+  },
+  "Parchim_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 169,
+    "studio_rows": 14,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3892668178382466,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neu_Ulm_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 169,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.263157894736842,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rotenburg_W\u00fcmme_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 168,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.32,
+    "warm_fallback_level": "studio_city"
+  },
+  "M\u00fcritz_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 168,
+    "studio_rows": 18,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2707518500246668,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neuburg_Schrobenhausen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 168,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2128109452736318,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bad_D\u00fcrkheim_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 168,
+    "studio_rows": 3,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4285714285714286,
+    "warm_fallback_level": "studio_city"
+  },
+  "Miesbach_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 167,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.186206896551724,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bamberg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 166,
+    "studio_rows": 25,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2575154730327145,
+    "warm_fallback_level": "studio_city"
+  },
+  "Prignitz_Kreis": {
+    "regio1": "Brandenburg",
+    "cleaned_rows": 164,
+    "studio_rows": 17,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4775828460038984,
+    "warm_fallback_level": "studio_city"
+  },
+  "Leer_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 159,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2428571428571429,
+    "warm_fallback_level": "studio_city"
+  },
+  "Pl\u00f6n_Kreis": {
+    "regio1": "Schleswig_Holstein",
+    "cleaned_rows": 154,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3320186524884512,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rhein_Pfalz_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 154,
+    "studio_rows": 4,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3555555555555556,
+    "warm_fallback_level": "studio_city"
+  },
+  "Landsberg_am_Lech_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 152,
+    "studio_rows": 12,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.187683284457478,
+    "warm_fallback_level": "studio_city"
+  },
+  "Jena": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 151,
+    "studio_rows": 32,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2962962962962963,
+    "warm_fallback_level": "studio_city"
+  },
+  "Trier_Saarburg_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 149,
+    "studio_rows": 6,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1740331491712708,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kelheim_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 149,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2222222222222223,
+    "warm_fallback_level": "studio_city"
+  },
+  "Zollernalbkreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 148,
+    "studio_rows": 22,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3571428571428572,
+    "warm_fallback_level": "studio_city"
+  },
+  "Weimarer_Land_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 143,
+    "studio_rows": 16,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3798076923076923,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hof": {
+    "regio1": "Bayern",
+    "cleaned_rows": 143,
+    "studio_rows": 14,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Uelzen_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 142,
+    "studio_rows": 12,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4097626752966559,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neustadt_an_der_Weinstra\u00dfe": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 142,
+    "studio_rows": 4,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Demmin_Kreis": {
+    "regio1": "Mecklenburg_Vorpommern",
+    "cleaned_rows": 141,
+    "studio_rows": 12,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.44,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bad_Kissingen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 141,
+    "studio_rows": 3,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2830188679245285,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hohenlohekreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 139,
+    "studio_rows": 3,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3801587301587301,
+    "warm_fallback_level": "studio_city"
+  },
+  "Osterholz_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 134,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2984126984126985,
+    "warm_fallback_level": "studio_city"
+  },
+  "S\u00fcdliche_Weinstra\u00dfe_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 132,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.318840579710145,
+    "warm_fallback_level": "studio_city"
+  },
+  "Heidenheim_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 132,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2190476190476192,
+    "warm_fallback_level": "studio_city"
+  },
+  "Lindau_Bodensee_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 131,
+    "studio_rows": 0,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.1783614457831324,
+    "warm_fallback_level": "all_city"
+  },
+  "Rottweil_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 131,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.289855072463768,
+    "warm_fallback_level": "studio_city"
+  },
+  "Aichach_Friedberg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 130,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2674418604651163,
+    "warm_fallback_level": "studio_city"
+  },
+  "Altenkirchen_Westerwald_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 129,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2702702702702702,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neunkirchen_Kreis": {
+    "regio1": "Saarland",
+    "cleaned_rows": 129,
+    "studio_rows": 5,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3846153846153846,
+    "warm_fallback_level": "studio_city"
+  },
+  "F\u00fcrth_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 128,
+    "studio_rows": 5,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2472140762463342,
+    "warm_fallback_level": "studio_city"
+  },
+  "Main_Tauber_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 127,
+    "studio_rows": 1,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Eichsfeld_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 127,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4634146341463414,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neumarkt_in_der_Oberpfalz_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 126,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.542857142857143,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schwalm_Eder_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 124,
+    "studio_rows": 2,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Straubing": {
+    "regio1": "Bayern",
+    "cleaned_rows": 124,
+    "studio_rows": 9,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2067965367965368,
+    "warm_fallback_level": "studio_city"
+  },
+  "Forchheim_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 120,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2640692640692641,
+    "warm_fallback_level": "studio_city"
+  },
+  "Miltenberg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 116,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2834125098970706,
+    "warm_fallback_level": "studio_city"
+  },
+  "Coburg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 114,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2777777777777777,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kyffh\u00e4userkreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 113,
+    "studio_rows": 7,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.52,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ansbach_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 112,
+    "studio_rows": 13,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2777777777777777,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bitburg_Pr\u00fcm_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 110,
+    "studio_rows": 3,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Birkenfeld_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 109,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.5,
+    "warm_fallback_level": "studio_city"
+  },
+  "N\u00fcrnberger_Land_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 109,
+    "studio_rows": 4,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2388059701492538,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kaiserslautern_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 108,
+    "studio_rows": 5,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3904347826086956,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oldenburg_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 108,
+    "studio_rows": 4,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.5396170212765958,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rhein_Hunsr\u00fcck_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 108,
+    "studio_rows": 3,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Nienburg_Weser_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 107,
+    "studio_rows": 15,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.2327777777777778,
+    "warm_fallback_level": "studio_city"
+  },
+  "Saalfeld_Rudolstadt_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 104,
+    "studio_rows": 8,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.4852941176470589,
+    "warm_fallback_level": "studio_city"
+  },
+  "Frankenthal_Pfalz": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 102,
+    "studio_rows": 5,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3402963195644206,
+    "warm_fallback_level": "studio_city"
+  },
+  "Olpe_Kreis": {
+    "regio1": "Nordrhein_Westfalen",
+    "cleaned_rows": 101,
+    "studio_rows": 1,
+    "city_size_flag": "low confidence",
+    "warm_ratio_used": 1.3333333333333333,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schwandorf_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 99,
+    "studio_rows": 6,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2916666666666665,
+    "warm_fallback_level": "studio_city"
+  },
+  "Weilheim_Schongau_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 98,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.358974358974359,
+    "warm_fallback_level": "studio_city"
+  },
+  "Landau_in_der_Pfalz": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 97,
+    "studio_rows": 16,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2333333333333334,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neckar_Odenwald_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 96,
+    "studio_rows": 11,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.5099629040805511,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ostallg\u00e4u_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 96,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3501712163129487,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bernkastel_Wittlich_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 95,
+    "studio_rows": 8,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3334637454355764,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dingolfing_Landau_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 95,
+    "studio_rows": 12,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3571428571428572,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rosenheim": {
+    "regio1": "Bayern",
+    "cleaned_rows": 94,
+    "studio_rows": 9,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hof_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 94,
+    "studio_rows": 6,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4129266750948166,
+    "warm_fallback_level": "studio_city"
+  },
+  "Garmisch_Partenkirchen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 93,
+    "studio_rows": 6,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.1696428571428572,
+    "warm_fallback_level": "studio_city"
+  },
+  "Coburg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 90,
+    "studio_rows": 6,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2222222222222223,
+    "warm_fallback_level": "studio_city"
+  },
+  "Cloppenburg_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 90,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2564102564102564,
+    "warm_fallback_level": "studio_city"
+  },
+  "Emmendingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 90,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.0714285714285714,
+    "warm_fallback_level": "studio_city"
+  },
+  "G\u00fcnzburg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 90,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3816666666666668,
+    "warm_fallback_level": "studio_city"
+  },
+  "Cham_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 90,
+    "studio_rows": 8,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Tuttlingen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 89,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.48,
+    "warm_fallback_level": "studio_city"
+  },
+  "Oberallg\u00e4u_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 88,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Waldeck_Frankenberg_Kreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 87,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.45,
+    "warm_fallback_level": "studio_city"
+  },
+  "Dillingen_an_der_Donau_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 86,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4,
+    "warm_fallback_level": "studio_city"
+  },
+  "Amberg": {
+    "regio1": "Bayern",
+    "cleaned_rows": 86,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2580645161290323,
+    "warm_fallback_level": "studio_city"
+  },
+  "Speyer": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 86,
+    "studio_rows": 7,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Friesland_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 86,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.6604166666666667,
+    "warm_fallback_level": "studio_city"
+  },
+  "Donau_Ries_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 85,
+    "studio_rows": 7,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.1504424778761062,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rottal_Inn_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 85,
+    "studio_rows": 17,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2863636363636364,
+    "warm_fallback_level": "studio_city"
+  },
+  "Vogelsbergkreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 84,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3863636363636365,
+    "warm_fallback_level": "studio_city"
+  },
+  "Zweibr\u00fccken": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 84,
+    "studio_rows": 9,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.375,
+    "warm_fallback_level": "studio_city"
+  },
+  "Donnersbergkreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 82,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3428571428571427,
+    "warm_fallback_level": "studio_city"
+  },
+  "Sonneberg_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 80,
+    "studio_rows": 6,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.582010582010582,
+    "warm_fallback_level": "studio_city"
+  },
+  "Merzig_Wadern_Kreis": {
+    "regio1": "Saarland",
+    "cleaned_rows": 78,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2666666666666666,
+    "warm_fallback_level": "all_city"
+  },
+  "Kaufbeuren": {
+    "regio1": "Bayern",
+    "cleaned_rows": 78,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2673992673992673,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kitzingen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 78,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3415071015918667,
+    "warm_fallback_level": "studio_city"
+  },
+  "Odenwaldkreis": {
+    "regio1": "Hessen",
+    "cleaned_rows": 75,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Main_Spessart_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 74,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.236842105263158,
+    "warm_fallback_level": "studio_city"
+  },
+  "Grafschaft_Bentheim_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 74,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4375971887561874,
+    "warm_fallback_level": "studio_city"
+  },
+  "Saale_Orla_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 73,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3636363636363635,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bayreuth_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 73,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2741935483870968,
+    "warm_fallback_level": "studio_city"
+  },
+  "Straubing_Bogen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 68,
+    "studio_rows": 6,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3203647416413373,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kempten_Allg\u00e4u": {
+    "regio1": "Bayern",
+    "cleaned_rows": 68,
+    "studio_rows": 12,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4304250590957974,
+    "warm_fallback_level": "studio_city"
+  },
+  "Cochem_Zell_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 67,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2272727272727273,
+    "warm_fallback_level": "studio_city"
+  },
+  "Regen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 67,
+    "studio_rows": 8,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4166666666666665,
+    "warm_fallback_level": "studio_city"
+  },
+  "S\u00f6mmerda_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 65,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4142076502732241,
+    "warm_fallback_level": "studio_city"
+  },
+  "Alt\u00f6tting_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 65,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.5090216519647153,
+    "warm_fallback_level": "studio_city"
+  },
+  "Bamberg_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 63,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.253968253968254,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ansbach": {
+    "regio1": "Bayern",
+    "cleaned_rows": 63,
+    "studio_rows": 15,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.24,
+    "warm_fallback_level": "studio_city"
+  },
+  "Amberg_Sulzbach_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 62,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4535411094313293,
+    "warm_fallback_level": "studio_city"
+  },
+  "Roth_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 62,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.1714285714285715,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wunsiedel_im_Fichtelgebirge_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 62,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.475,
+    "warm_fallback_level": "studio_city"
+  },
+  "Hildburghausen_Kreis": {
+    "regio1": "Th\u00fcringen",
+    "cleaned_rows": 59,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4659893412174407,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kulmbach_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 59,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2691271551724137,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kusel_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 56,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3017857142857143,
+    "warm_fallback_level": "all_city"
+  },
+  "Wittmund_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 55,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.6521739130434783,
+    "warm_fallback_level": "studio_city"
+  },
+  "S\u00fcdwestpfalz_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 55,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "L\u00fcchow_Dannenberg_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 54,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.5896103896103897,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schweinfurt": {
+    "regio1": "Bayern",
+    "cleaned_rows": 53,
+    "studio_rows": 0,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2321036451471232,
+    "warm_fallback_level": "all_city"
+  },
+  "Soltau_Fallingbostel_Kreis": {
+    "regio1": "Niedersachsen",
+    "cleaned_rows": 51,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4857142857142858,
+    "warm_fallback_level": "studio_city"
+  },
+  "Sigmaringen_Kreis": {
+    "regio1": "Baden_W\u00fcrttemberg",
+    "cleaned_rows": 51,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.4142857142857141,
+    "warm_fallback_level": "studio_city"
+  },
+  "Tirschenreuth_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 49,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.5379003338691728,
+    "warm_fallback_level": "studio_city"
+  },
+  "Weiden_in_der_Oberpfalz": {
+    "regio1": "Bayern",
+    "cleaned_rows": 48,
+    "studio_rows": 8,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3047404173625203,
+    "warm_fallback_level": "studio_city"
+  },
+  "Sankt_Wendel_Kreis": {
+    "regio1": "Saarland",
+    "cleaned_rows": 44,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2586206896551724,
+    "warm_fallback_level": "all_city"
+  },
+  "Vulkaneifel_Kreis": {
+    "regio1": "Rheinland_Pfalz",
+    "cleaned_rows": 42,
+    "studio_rows": 4,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.1612903225806452,
+    "warm_fallback_level": "studio_city"
+  },
+  "Memmingen": {
+    "regio1": "Bayern",
+    "cleaned_rows": 42,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2776119402985076,
+    "warm_fallback_level": "studio_city"
+  },
+  "Wei\u00dfenburg_Gunzenhausen_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 39,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2805010893246187,
+    "warm_fallback_level": "studio_city"
+  },
+  "Rh\u00f6n_Grabfeld_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 38,
+    "studio_rows": 0,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3100908432159204,
+    "warm_fallback_level": "all_city"
+  },
+  "Neustadt_a.d._Aisch_Bad_Windsheim_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 36,
+    "studio_rows": 0,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.2510504201680672,
+    "warm_fallback_level": "all_city"
+  },
+  "Schwabach": {
+    "regio1": "Bayern",
+    "cleaned_rows": 35,
+    "studio_rows": 2,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.16664700678266,
+    "warm_fallback_level": "studio_city"
+  },
+  "Schweinfurt_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 34,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.3288770053475936,
+    "warm_fallback_level": "studio_city"
+  },
+  "Lichtenfels_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 31,
+    "studio_rows": 3,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.213922046806144,
+    "warm_fallback_level": "studio_city"
+  },
+  "Freyung_Grafenau_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 28,
+    "studio_rows": 5,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Ha\u00dfberge_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 24,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.35,
+    "warm_fallback_level": "studio_city"
+  },
+  "Neustadt_a.d._Waldnaab_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 16,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.0,
+    "warm_fallback_level": "studio_city"
+  },
+  "Kronach_Kreis": {
+    "regio1": "Bayern",
+    "cleaned_rows": 12,
+    "studio_rows": 1,
+    "city_size_flag": "insufficient data",
+    "warm_ratio_used": 1.696969696969697,
+    "warm_fallback_level": "studio_city"
+  }
+}

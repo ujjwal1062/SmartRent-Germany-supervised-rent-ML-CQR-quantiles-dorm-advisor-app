@@ -1,0 +1,43 @@
+{
+  "global_ratio": 0.7685,
+  "room_ratio": {
+    "single": 0.7685,
+    "indep": 0.9161
+  },
+  "state_ratios": {
+    "Baden_W\u00fcrttemberg": 0.9392,
+    "Bayern": 0.7934,
+    "Berlin": 0.3825,
+    "Brandenburg": 0.761,
+    "Hamburg": 0.7685,
+    "Hessen": 1.15,
+    "Nordrhein_Westfalen": 1.0968,
+    "Rheinland_Pfalz": 0.7354,
+    "Saarland": 1.0321,
+    "Sachsen_Anhalt": 1.15
+  },
+  "global_spread_ratio": 0.2336,
+  "ridge": {
+    "use": true,
+    "weights": [
+      5.850628221122363,
+      0.06839112149435607,
+      -0.005805294265864958,
+      0.005805294265699606
+    ],
+    "x_mean": [
+      6.15505801571215,
+      0.9658119658119658,
+      0.03418803418803419
+    ],
+    "x_std": [
+      0.2934663168514026,
+      0.18171189423478024,
+      0.18171189423478024
+    ],
+    "mae_eur": 92.03,
+    "rmse_eur": 118.73
+  },
+  "n_numeric_dorm_rows": 117,
+  "note": "Supervised dorm-rent model combining parsed Studierendenwerk ranges with city private-studio ML benchmark."
+}

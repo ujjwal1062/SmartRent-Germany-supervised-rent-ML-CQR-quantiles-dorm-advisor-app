@@ -1,0 +1,2 @@
+university,dorm_name,room_type,rent_eur_min,rent_eur_max,furnished,includes_utilities,includes_internet,bike_storage,parking,wait_time_months,application_opens,apply_url,source_url,date_accessed
+EXAMPLE_REPLACE_ME,EXAMPLE,single_room_shared_flat,,,unknown,unknown,unknown,unknown,unknown,unknown,,,,2026-12-17T13:08:07+00:00

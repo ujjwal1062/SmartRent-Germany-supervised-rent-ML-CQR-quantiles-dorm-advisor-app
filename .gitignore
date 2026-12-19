@@ -1,0 +1,29 @@
+
+# Raw/processed large datasets
+datasets/immo_data.csv/
+datasets/immo_data.csv/immo_data.csv
+data_processed/
+reports/*.csv
+reports/*.txt
+reports/*.png
+
+# External caches (keep tidy CSV outputs, ignore raw caches)
+datasets/external/raw/
+datasets/external/studierendenwerk_cache/
+datasets/external/*cache*.json
+datasets/external/geocode*.json
+datasets/external/overpass*.json
+datasets/external/city_centers_cache.json
+datasets/external/dorm_geocode_cache*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

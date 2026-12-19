@@ -1,0 +1,5 @@
+snapshot_label,snapshot_month,index_value,latest_month,latest_index_value,ratio,source_url,date_accessed
+Sep18,2018-09,105.05,2026-10,121.37,1.1553545930509281,Eurostat prc_hicp_minr CP041,2026-12-15T23:01:03+00:00
+May19,2019-05,106.12,2026-10,121.37,1.1437052393516773,Eurostat prc_hicp_minr CP041,2026-12-15T23:01:03+00:00
+Oct19,2019-10,106.74,2026-10,121.37,1.1370620198613455,Eurostat prc_hicp_minr CP041,2026-12-15T23:01:03+00:00
+Feb20,2020-02,107.28,2026-10,121.37,1.131338553318419,Eurostat prc_hicp_minr CP041,2026-12-15T23:01:03+00:00
