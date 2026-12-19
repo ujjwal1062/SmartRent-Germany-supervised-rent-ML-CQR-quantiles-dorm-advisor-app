@@ -68,7 +68,9 @@ def load_models():
     models = {}
     for tag, path in meta["model_files"].items():
         m = xgb.XGBRegressor()
-        m.load_model(path)
+        # WHY: the metadata JSON stores Windows paths (D:\...); keep only the file
+        # name and load it from this repo's own models folder so it works on Linux.
+        m.load_model(str(config.MODELS_DIR / Path(str(path).replace("\\", "/")).name))
         models[tag] = m
     dorm_model_path = config.MODELS_DIR / "dorm_rent_model.json"
     dorm_model = json.loads(dorm_model_path.read_text(encoding="utf-8")) if dorm_model_path.exists() else {}
@@ -321,7 +323,6 @@ def generate_personalized_advice(
         if off_min is not None and off_max is not None:
             mid = 0.5 * (off_min + off_max)
             lines.append(f"- In **{city}**, reference Studierendenwerk dorm range is **{off_min:.0f}–{off_max:.0f} EUR** (mid ~{mid:.0f} EUR).")
-            lines.append("- Note: Berlin public dorms are heavily subsidized (~200–450 EUR) even though Berlin private flats are expensive (~634 EUR cold / 762 EUR warm).")
         if rent > 450 and bathroom == "Shared bathroom":
             lines.append(f"- **Caution:** {rent:.0f} EUR for shared bathroom in a public dorm is high (typical subsidized shared-bath rooms ~200–400 EUR).")
     elif product_type.startswith("Private"):
@@ -480,6 +481,7 @@ def answer_followup_question(question: str, evaluated: list[dict], city: str, ur
 def main():
     st.set_page_config(page_title="SmartRent Germany — Find Your Dorm", layout="wide")
     st.title("SmartRent Germany — University & Student Dorm Advisor")
+    st.caption("Rent figures marked ML are rough estimates, not official prices; verify on the Studierendenwerk page. Map data © OpenStreetMap contributors.")
 
     artifacts = load_models()
     unis, osm_dorms, official_dorms, wg_manual = load_data()
@@ -683,12 +685,12 @@ def main():
         cat_rows = [
             {"Room category": "1. Public Student Dorm (Studierendenwerk single/shared room)",
              "Estimated monthly range (EUR)": pub_range_txt,
-             "Typical facilities": "Shared bath/kitchen, subsidized, waitlist 6–12 months",
+             "Typical facilities": "Usually shared bath/kitchen and subsidized; waiting times vary by Studierendenwerk, check the official page",
              "Best for": "Lowest price, apply early"},
             {"Room category": "2. Private Dorm / Commercial Student Residence",
              "Estimated monthly range (EUR)": f"Within private studio ML range: {round(studio_q10_2026)} – {round(studio_q90_2026)} cold (mid ~{round(studio_q50_2026)})",
              "Typical facilities": "Furnished studio, private bath/kitchenette, internet included",
-             "Best for": "Arrival semester when public dorm waitlist is 6–12 months"},
+             "Best for": "Arrival semester when a public dorm place is not yet secured"},
             {"Room category": "3. Private Studio / Apartment (ImmoScout24 market)",
              "Estimated monthly range (EUR)": f"{round(studio_q10_2026)} – {round(studio_q90_2026)} cold; warm ~{round(studio_warm_mid)}",
              "Typical facilities": "Private bath & kitchen, often unfurnished",
