@@ -2,3 +2,4 @@ streamlit==1.68.0
 pandas>=2.2,<4
 numpy>=1.26,<3
 xgboost==3.4.1
+scikit-learn>=1.5
